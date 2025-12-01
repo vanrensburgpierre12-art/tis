@@ -1,0 +1,17 @@
+{
+  "siteTitle": "Your Brand Name",
+  "tagline": "Your custom tagline here",
+  "logoPath": "/static/logo.png",
+  "logoWidth": "150px",
+  "logoHeight": "60px",
+  "headerBackground": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+  "headerTextColor": "#ffffff",
+  "headerHeight": "120px",
+  "backgroundColor": "#f5f5f5",
+  "fontFamily": "Arial, sans-serif",
+  "showFooter": true,
+  "footerBackground": "#333333",
+  "footerTextColor": "#ffffff",
+  "footerText": "© 2024 All rights reserved",
+  "customCSS": ""
+}
